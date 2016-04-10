@@ -17,7 +17,7 @@ La estructura de carpetas definida para la aplicación CALCULADORA POR LÍNEA DE
 ### Normas de etiquetado y nombramiento de archivos
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
         	
-**CLC.DIS.T.NombreArtefacto**
+> **CLC.DIS.T.NombreArtefacto**
  
 En donde,
 **CLC**: Sigla para identificar de manera única al proyecto CALCULADORA POR LINEA DE COMANDO.
