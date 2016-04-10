@@ -6,6 +6,7 @@
 ### Propósito
 Este documento describe las actividades de gestión de configuración de software que deben ser llevadas a cabo durante el proceso de desarrollo del proyecto. Aquí se definen tanto los artefactos que se pondrán bajo control de configuración como los procedimientos que deben ser seguidos por los integrantes del equipo de trabajo.
 
+--
 
 ### Alcance
 El tiempo de duración del proyecto está limitado a 3 semanas, por lo tanto se busca una rápida respuesta a los cambios.
@@ -20,6 +21,7 @@ Ateniéndose a las condiciones fijadas, se propone:
 - Crear un historial verificable de los estados actuales y anteriores de los productos de trabajo.
 - La mejora continua de procesos de trabajo.
 
+--
 
 ### Terminología
 - CLC	Calculadora por línea de comando.
