@@ -1,10 +1,11 @@
 ---
-Las actividades del proyecto CALCULADORA POR LINEA DE COMANDO serán coordinadas por una persona, el GPCM. Adicionalmente se incluye una persona de respaldo.
+> Las actividades del proyecto CALCULADORA POR LINEA DE COMANDO serán coordinadas por una persona, el GPCM. Adicionalmente se incluye una persona de respaldo.
 Las actividades, procesos, procedimientos y políticas del presente documento deberán ser seguidos por todos los miembros del proyecto. Es responsabilidad de cada persona aplicarla de manera adecuada, de acuerdo con su rol/función.
 
-| Función | Titular | Suplente |
-| --------|---------|-------|
-| GPCM  | Nombre   | Nombre    |
+>| Función | Titular | Suplente |
+>| --------|---------|-------|
+>| GPCM  | Nombre   | Nombre    |
+>
 
 ---
 
