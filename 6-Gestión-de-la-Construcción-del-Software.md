@@ -11,7 +11,7 @@ Se pueden realizar alternativamente y en forma paralela pruebas locales de forma
 
 --
 
-### Herramienta de Integración Contínua
+### Herramienta de Integración Continua
 
 Travis se utiliza como herramienta de integración continua:
 
