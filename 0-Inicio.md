@@ -10,12 +10,21 @@
 
 ---
 
-> ### Autores:
-        Armando, Gaspar -
-        Ceballos, Matías -
-        Zimmel, Ezequiel - 33382573
- 
- 
-> Versión 1.0 - Fecha 09/04/2016
+> ### Autores
+
+>|     Nombre       |    DNI    | Contacto                 |
+>| ---------------- | --------- | -------------------------| 
+>| Armango, Gaspar  |           |                          |
+>| Ceballo, Matías  |           |                          |
+>| Zimmel, Ezequiel | 33382573  | ezequielzimmel@gmail.com |
+
+
+--
+
+### Historial de revisiones
+
+| Versión | Fecha    | Sumario de cambios |
+| ------- | -------- | ------------------ |
+| 1.0.0   | 10/04/16 | Documento inicial  | 
 
 ---
