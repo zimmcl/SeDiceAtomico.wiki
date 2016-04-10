@@ -18,3 +18,5 @@ Travis se utiliza como herramienta de integración continua:
 | Campo    |                 Valor                               |
 | -------- | --------------------------------------------------- |
 |Dirección | https://travis-ci.org/zimmcl/SeDiceAtomico/branches |
+
+---
